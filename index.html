@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Séries Globo</title>
+
+    <!-- TODO: garantir que a pasta css/ existe e o arquivo style.css também -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <aside class="sidebar">
+
+
+        <div class="sidebar-header">
+              <button class="sidebar-toggle">&#9776;</button>
+              <h2 class="sidebar-title">Séries+</h2>
+            </div>
+
+        <div class="sidebar-search">
+            <img src="./images/lupa.png" alt="Buscar">
+            <input type="text" placeholder="Pesquisar...">
+        </div>
+      
+        <nav class="sidebar-menu">
+      
+          <a class="menu-item" href="#">
+            <img src="./images/inicio.png" class="menu-icon" alt="Início">
+            <span>Início</span>
+          </a>
+      
+          <a class="menu-item" href="#">
+            <img src="./images/series.png" class="menu-icon" alt="Séries">
+            <span>Séries</span>
+          </a>
+
+          <a class="menu-item" href="#">
+            <img src="./images/generos.png" class="menu-icon" alt="Gênero">
+            <span>Gênero</span>
+          </a>
+      
+          <a class="menu-item" href="#">
+            <img src="./images/favoritos.png" class="menu-icon" alt="Favoritos">
+            <span>Favoritos</span>
+          </a>
+      
+          <a class="menu-item" href="#">
+            <img src="./images/icone1.png" class="menu-icon" alt="Configurações">
+            <span>Configurações</span>
+          </a>
+      
+        </nav>
+      
+      </aside>
+      
+    <!-- Cabeçalho -->
+    <main class="content">
+    <header>
+        <div class="container header-container">
+            <h1 class="logo"><!-- TODO: nome do site, ex: "Séries+Tay" --></h1>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="#inicio">Aplicativos</a></li>
+                    <li><a href="#series">Atualizações</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção destaque -->
+    <section id="inicio" class="secao destaque">
+        <div class="container destaque-conteudo">
+            <div class="destaque-texto">
+                <h2><!-- TODO: título de destaque, ex: "Descubra novas séries para maratonar" --></h2>
+                <p><!-- TODO: texto chamativo explicando o objetivo da página --></p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção catálogo de séries -->
+    <section id="series" class="secao secao-cinza">
+        <div class="container">
+            <h2 class="titulo-series">Séries em destaque</h2>
+             <!-- Filtros visuais de gêneros (não precisam funcionar) -->
+             <div class="filtros">
+                <!-- TODO: trocar ou adicionar gêneros -->
+                <button class="filtro">Todos</button>
+                <button class="filtro">Ação</button>
+                <button class="filtro">Comédia</button>
+                <button class="filtro">Drama</button>
+            </div>
+
+            <div class="grid-series">
+                <!-- Card 1 -->
+                <div class="card-serie">
+                    <!-- TODO: trocar os dados da série -->
+                    <img src="https://img.odcdn.com.br/wp-content/uploads/2023/03/Destaque-The-Mandalorian.jpeg" alt="Nome da série">
+                    <h3>The Mandalorian</h3>
+                    <p class="genero">Gênero: <!-- ex: Ficção científica -->Ficção científica</p>
+                    <p class="descricao">
+                        <!-- Pequena descrição da série -->
+                        Sinopse: Em The Mandalorian, acompanhamos a história de Din Djarin (Pedro Pascal), um guerreiro solitário que trabalha como caçador de recompensas. Ele embarca numa jornada pelos territórios esquecidos da galáxia, logo após a queda do Império e antes da criação da temida Primeira Ordem. O Mandaloriano está sempre buscando formas de melhorar sua armadura, até que recebe uma missão de um cliente misterioso no submundo de Nevarro. Ele precisa rastrear e capturar um alvo sem nome, de aproximadamente cinquenta anos e, apesar de seu cliente parecer não se importar, o Dr. Pershing (Omid Abtahi) insiste que seja mantido vivo. Então, ele encontra Grogu, um ser enigmático da raça de Yoda que precisa de sua ajuda. O Mandaloriano escolhe proteger Grogu, ou “A Criança”, como também é conhecido. Em sua busca para entender as origens de Grogu, os dois são perseguidos por Moff Gideon, um ex-governador do Império que teve a vida impactada depois que os rebeldes destruíram a segunda Estrela da Morte.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-serie">
+                    <img src="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/77daa47b-1d60-450f-849a-e10cad30f871/compose?aspectRatio=1.78&format=webp&width=1200" alt="Nome da série">
+                    <h3>Modern Family</h3>
+                    <p class="genero">Gênero: <!-- ... -->Sitcom.</p>
+                    <p class="descricao">
+                        <!-- descrição -->
+                        Sinopse: Com uma narração oculta, a série oferece uma perspectiva honesta e muitas vezes hilária do cotidiano de uma família. O casal Phil e Claire deseja ter um relacionamento aberto com seus três filhos, mas com um adolescente que tenta amadurecer rápido demais, uma filha muito esperta para sua idade e um filho em crise, o desafio é bem grande. Jay e a esposa criam o filho ao mesmo tempo que lidam com os problemas trazidos pela grande diferença de idade. As parceiras Mitchell e Cameron enfrentam novos desafios após a adoção de uma criança do Vietnã.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-serie">
+                    <img src="https://natiescouto.com.br/wp-content/uploads/2024/07/the-bear-cartaz-serie.jpg" alt="Nome da série">
+                    <h3>The Bear</h3>
+                    <p class="genero">Gênero: <!-- ... -->Drama.</p>
+                    <p class="descricao">
+                        <!-- descrição -->
+                        Sinopse: Carmy luta para transformar a lanchonete da família e a si mesmo enquanto trabalha ao lado de uma equipe rude e difícil que acaba se revelando como sua família escolhida. A série explora o estresse da cozinha, a dinâmica familiar disfuncional e a busca por pertencimento, transformando o caos em uma jornada de cura e criação de uma nova família escolhida.  
+                    </p>
+                </div>
+
+                <div class="card-serie">
+                    <img src="https://miro.medium.com/1*qJPlN4-UTiucqaKjNOyKPQ.jpeg" alt="Nome da série">
+                    <h3>Dark</h3>
+                    <p class="genero">Gênero: <!-- ... -->Thriller.</p>
+                    <p class="descricao">
+                        <!-- descrição -->
+                        Dark é uma complexa série alemã da Netflix sobre o desaparecimento de crianças em uma cidadezinha chamada Winden, que expõe os segredos de quatro famílias (Kahnwald, Nielsen, Doppler, Tiedemann) e revela um mistério de viagem no tempo que se estende por várias gerações, com eventos se repetindo em ciclos de 33 anos, envolvendo um apocalipse e a manipulação do espaço-tempo para tentar quebrar um loop eterno. A trama envolve física, filosofia e conspirações, com os personagens tentando entender e alterar o destino.  </p>
+                </div>
+
+                <div class="card-serie">
+                    <img src="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/7d12a812-2078-4a7b-a181-c14ab8d71fbd/compose?aspectRatio=1.78&format=webp&width=1200" alt="Nome da série">
+                    <h3>Clone Wars</h3>
+                    <p class="genero">Gênero: <!-- ... -->Ficção científica.</p>
+                    <p class="descricao">
+                        <!-- descrição -->
+                        Star Wars: The Clone Wars (A Guerra dos Clones) foca nos três anos de conflito entre a República Galáctica e a Confederação de Sistemas Independentes, mostrando as aventuras de Anakin Skywalker, Obi-Wan Kenobi, Yoda e a nova padawan de Anakin, Ahsoka Tano, liderando o exército de clones contra os separatistas, enquanto o Chanceler Palpatine manipula os eventos por trás das cortinas para cumprir seus planos sombrios, tudo entre os eventos de Episódio II e Episódio III de Star Wars.</p>    
+                    </div>
+                <div class="card-serie">
+                    <img src="https://lumiere-a.akamaihd.net/v1/images/1920x1080_logo_9ac9bc12.png" alt="Bad Batch">
+                    <h3>Bad Batch</h3>
+                    <p class="genero">Gênero: <!-- ... -->Ficção científica, Ação.</p>
+                    <p class="descricao">
+                        <!-- descrição -->
+                         Star Wars: The Bad Batch segue a Força Clone 99, um esquadrão de clones geneticamente únicos e habilidosos, enquanto eles buscam um novo propósito como mercenários na galáxia após o fim das Guerras Clônicas e a ascensão do Império, protegendo a jovem clone Ômega e navegando pelas perigosas mudanças políticas e ameaças imperiais, como revelado na série animada do Disney+. </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="secao">
+        <div class="container">
+            <h2>Sobre o catálogo</h2>
+            <p>
+                <!-- TODO: explicar em 1 ou 2 parágrafos o objetivo do site.
+                     Ex: projeto de estudo de HTML e CSS, recomendações pessoais, etc. -->
+                     A proposta é apresentar informações básicas sobre cada série, como gênero e sinopse, simulando a interface de uma plataforma de streaming. O projeto também explora recursos de design, como menus laterais, efeitos visuais nos cards e organização do conteúdo em seções.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="secao secao-cinza">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Quer enviar sugestões de séries?</p>
+            <ul class="lista-contato">
+                <li><strong>Email:</strong> <!-- TODO: email fictício ou real -->series.globo@gmail.com</li>
+                <li><strong>Instagram:</strong> <!-- TODO: @user ou link -->globo_series.ofc</li>
+                <li><strong>Outra rede:</strong> <!-- TODO: opcional -->Globo Séries</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - <!-- TODO: nome do site ou do aluno -->. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    </main>
+</body>
+<script>
+    const sidebar = document.querySelector(".sidebar");
+    const toggle = document.querySelector(".sidebar-toggle");
+  
+    toggle.addEventListener("click", ()=>{
+      sidebar.classList.toggle("collapsed");
+    });
+  </script>
+  
+</html>
